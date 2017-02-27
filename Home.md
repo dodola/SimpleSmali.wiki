@@ -1,11 +1,12 @@
 Welcome to the SimpleSmali wiki!
 
 关键字列表：
-move-result
-move-result-wide
-move-result-object
-move-exception
-goto
+
+move-result    
+move-result-wide    
+move-result-object    
+move-exception    
+goto    
 goto_16
 goto_32
 packed-switch
